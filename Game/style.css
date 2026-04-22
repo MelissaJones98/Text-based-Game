@@ -1,0 +1,102 @@
+.chewy-regular {
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.dynapuff-sirGalahad> {
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.jacquard-12-regular {
+    font-family: "Jacquard 12", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+body {
+    background-color: rgb(40, 51, 51);
+    font-family: "Jacquard 12";
+    color: antiquewhite;
+    height: 100%;
+}
+h1 {
+    font-size: 100px;
+    text-align: center;
+    color: antiquewhite;
+}
+h2 {
+    font-size: 75px;
+    text-align: center;
+    color: antiquewhite;
+}
+#startMenu {
+    font-size: 50px;
+    font-weight: bold;
+    padding: 10px;
+    color: rgb(40, 51, 51);
+    width: 100;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.menuButton {
+    list-style-type: none;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: antiquewhite;
+    border-radius: 15px;
+}
+.menuButton:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+.back {
+    align-items: left;
+    width: 130px;
+    background-color: antiquewhite;
+    color: rgb(40, 51, 51);
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 25px;
+    border: none;
+    font-family: inherit;
+}
+td {
+    height: 50px;
+    width: 70px;
+    text-align: center;
+    padding: 0;
+}
+#controlPad {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.ctrlPadBtn {
+    width: 60px;
+    background: none;
+    color: antiquewhite;
+    border: none;
+    padding: 0;
+}
+#attackBtn {
+    width: 130px;
+    background-color: antiquewhite;
+    color: rgb(40, 51, 51);
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 40px;
+    font-weight: bolder;
+    border: none;
+    font-family: inherit;
+    height: 100%;
+}

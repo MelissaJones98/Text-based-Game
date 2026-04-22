@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Game Title Here</title>
+        <meta charset="UTF-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Chewy&family=DynaPuff:wght@400..700&family=Jacquard+12&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <!-- add back in to body tag once level1 function has been made onload="level1()" -->
+    <body> 
+        <button class="back" onclick="returnToMenu()">Main Menu</button>
+        <h2>Level 1</h2>
+        <div id="levelImage">
+            <!-- level image here  -->
+        </div>
+        <div id="gamePlayDisplay">
+            <!-- gameplay action text here  -->
+        </div>
+            <table id="controlPad">
+                <tr>
+                    <td><button id="backwardsBtn" class="ctrlPadBtn" onclick="moveBackwards()"><i class="fa fa-caret-square-o-left" style="font-size: 60px;"></i></button></td>
+                    <td style="width: 140px"><button id="attackBtn" class="ctrlPadBtn">Attack!</button></td>
+                    <td><button id="forwardsBtn" class="ctrlPadBtn" onclick="moveForwards()"><i class="fa fa-caret-square-o-right" style="font-size:60px;"></i></button></td>
+                </tr>
+            </table>
+        <script src="game.js"></script>
+    </body>
+</html>
